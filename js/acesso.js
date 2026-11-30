@@ -173,7 +173,10 @@
       }
       return {
         id: String(u.idEscola || u.idUnidade || u.codigo || "").trim(),
-        tipo: String(u.tipo || r.perfilAcesso || "").toUpperCase(),
+        // perfilAcesso (ESCOLA | SEMEC) é a classificação do backend. u.tipo é o
+        // TIPO_UNIDADE da planilha (CME, CMEI, EM...) e não serve para decidir a área
+        // (30/11/2026: contas de escola caíam em "Esta área é de outra equipe").
+        tipo: String(r.perfilAcesso || u.tipo || "").toUpperCase(),
         nome: String(u.nome || "").trim()
       };
     });
