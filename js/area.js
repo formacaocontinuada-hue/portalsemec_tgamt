@@ -165,7 +165,9 @@
       .then(function (resultado) {
         var unidade = resultado[0];
         if (config.tipos.indexOf(unidade.tipo) === -1) {
-          mostrarPorta("outraArea");
+          // Sem uma área para indicar (ex.: Área da Escola), a tela não pode ficar vazia.
+          if (config.outraArea) mostrarPorta("outraArea");
+          else mostrarPorta("negado");
           return;
         }
         aplicarUnidade(unidade, resultado[1]);
