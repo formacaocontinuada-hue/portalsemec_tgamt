@@ -1,6 +1,6 @@
 {
   "_leia": "Lista única de ferramentas do Portal SEMEC. Cada item vira um cartão em cada área listada em 'areas'. Cada cartão mostra o Tangará indicado em mascote (arquivo em assets/mascote). Para incluir um sisteminha novo, acrescente um item. situacao: pronta | em-construcao | planejada. Um cartão só vira link quando a situação é 'pronta' e o endereço está preenchido. grupo: 'adicional' coloca o cartão na seção Funções adicionais (sem o campo, fica em Ferramentas). Abas: tudo do Portal abre na mesma aba (cada sistema tem caminho de volta); novaAba: true só para o que não tem volta (pasta do Drive). levaDe: true acrescenta ?de=<área> ao endereço, para o botão Voltar do sistema levar à mesma área.",
-  "atualizado_em": "2026-11-25",
+  "atualizado_em": "2026-11-30",
   "areas": {
     "escola": "Área da Escola",
     "semec": "Área da SEMEC",
@@ -30,6 +30,18 @@
       "mascote": "tangara-quadro-servidores",
       "situacao": "pronta",
       "endereco": "https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbzumsOhienpriMj203mudAPjraGwO1_xe8F3ZutcN-skfU3K3jpUY2nvHsfmuCCDF3_dw/exec"
+    },
+    {
+      "id": "formulario-carteira",
+      "areas": [
+        "escola"
+      ],
+      "nome": "Formulário da carteira funcional",
+      "descricao": "Link para enviar aos servidores: cada um manda pelo celular a foto e os dados da carteira. A escola confere as respostas no Quadro de servidores.",
+      "mascote": "tangara-quadro",
+      "situacao": "pronta",
+      "endereco": "https://forms.gle/VdyqbNfHvVTnbWnV8",
+      "novaAba": true
     },
     {
       "id": "gerador-certificados-2026",

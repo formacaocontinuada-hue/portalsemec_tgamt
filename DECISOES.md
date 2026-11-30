@@ -251,6 +251,11 @@ sistema ao trocar de tela.
   - **`?de=escola|semec|formador|publico`**: o link leva o nome da área (nada de dado pessoal). Sorteia e Calculadora mostram "Voltar para a Área da…". A Central mostra o menu do Formador (`de=formador`) ou só as informações (`de=publico`); sem `?de=`, segue o menu da conta (escola ou SEMEC).
   - Os menus da Central, da Área do Formador e da Área do Administrador repetem os itens da área de origem, incluindo Funções adicionais (Sorteia e Calculadora) e Assistência.
 
+**Carteira 2027 e formulário na Área da Escola (30/11/2026)**
+- As carteiras emitidas a partir de agora valem até **2027** (`ANO_CARTEIRA` no Quadro). As escolas começam pelos efetivos em exercício; o Quadro não bloqueia outros vínculos (a conferência do direito é da escola).
+- O link do **formulário da carteira** fica na Área da Escola (cartão e menu, em outra aba, porque o Google Forms não tem caminho de volta) e no painel da carteira do Quadro, com "Copiar link" e "Copiar mensagem".
+- **Conferência das respostas no Quadro:** a escola vê as respostas de quem está no seu quadro (pelo CPF, que não aparece na tela) ou de quem marcou a escola como local de trabalho; confere a foto e escolhe "Usar esta foto" (recortada em 3:4, mesmas regras de "Salvar esta foto"; a data de nascimento entra no cadastro só se ele estiver sem) ou "Recusar". As decisões ficam na aba CONFERENCIA_ESCOLAS da planilha de respostas e nos logs.
+
 ## Pendências
 - Endereços publicados das ferramentas (ver campo `pendencia` em `dados/ferramentas.json`).
 - Logística: quais ferramentas entram.
