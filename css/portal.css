@@ -1341,7 +1341,9 @@ a.tool-card:focus-visible {
     padding: 54px;
     background:
       linear-gradient(90deg, rgba(2, 31, 73, 0.98) 0%, rgba(3, 40, 86, 0.92) 34%, rgba(4, 47, 102, 0.54) 62%, rgba(4, 47, 102, 0.12) 100%),
-      url("../assets/marca/banner-acesso.webp") 66% center / cover no-repeat;
+      /* 03/12/2026: a imagem agora é a original em alta (2172 px), sem a compressão forte de antes */
+      url("../assets/marca/banner-acesso.webp") 66% center / cover no-repeat,
+      #04184d;
   }
 
   .auth-shell {
