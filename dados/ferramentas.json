@@ -44,28 +44,6 @@
       "novaAba": true
     },
     {
-      "id": "gerador-certificados-2026",
-      "areas": [
-        "semec"
-      ],
-      "nome": "Gerar certificados de um evento",
-      "descricao": "Lista de presença, dados do evento e conferência com a Base: os certificados saem pela fila. Também lança eventos na Etapa I.",
-      "mascote": "tangara-gerador-certificados-2026",
-      "situacao": "pronta",
-      "endereco": "https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwHRyY3rusynNpVf6PE1_JzXTca9-o8BG9WMfubRR_HABe8bqDoiIS0uqX7zT0Kg4LYbQ/exec?tela=evento"
-    },
-    {
-      "id": "gerador-calendario-escolar",
-      "areas": [
-        "semec"
-      ],
-      "nome": "Gerador de Calendário Escolar",
-      "descricao": "Lançar os dias, conferir os dias letivos e publicar para as escolas os calendários da Educação Infantil e do Ensino Fundamental.",
-      "mascote": "tangara-gerador-calendario",
-      "situacao": "pronta",
-      "endereco": "https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwasIQGHfuKFS9zlfo5iAREdpAFfWDIMO6jCYn1LVoOnVvfXzui8xbe-nSWyOEWgVIB/exec"
-    },
-    {
       "id": "area-formador",
       "areas": [
         "semec"
@@ -132,17 +110,6 @@
       "situacao": "pronta",
       "endereco": "https://formacaocontinuada-hue.github.io/central-certificados-semec/validar-certificado.html",
       "levaDe": true
-    },
-    {
-      "id": "area-administrador",
-      "areas": [
-        "semec"
-      ],
-      "nome": "Área do Administrador",
-      "descricao": "Fila de geração dos certificados, não gerados, reemissão e pedidos das formadoras. Só a administração do Portal entra.",
-      "mascote": "tangara-area-administrador",
-      "situacao": "pronta",
-      "endereco": "https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwHRyY3rusynNpVf6PE1_JzXTca9-o8BG9WMfubRR_HABe8bqDoiIS0uqX7zT0Kg4LYbQ/exec"
     },
     {
       "id": "calendario-escolar",
