@@ -74,7 +74,7 @@
       "descricao": "Área de trabalho das ilhas formativas: certificados do público, calendário e validação.",
       "mascote": "tangara-area-formador",
       "situacao": "pronta",
-      "endereco": "formador.html"
+      "endereco": "../area-do-formador/"
     },
     {
       "id": "certificados-publico",
@@ -85,7 +85,7 @@
       "descricao": "Todos os eventos que já têm certificado, com data, carga horária e para quem é. Ver quem recebeu, procurar uma pessoa, abrir o PDF e pedir correção.",
       "mascote": "tangara-certificados-gerados",
       "situacao": "pronta",
-      "endereco": "https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwkUtTzOueOtOcd8ygmNj5_ojuWpq5Ga5sMVRsgke48nu8tdvNj5ISU06x4ScUqJoKf/exec"
+      "endereco": "https://formacaocontinuada-hue.github.io/area-do-formador/"
     },
     {
       "id": "pedir-certificado",
@@ -107,7 +107,7 @@
       "descricao": "Pedidos de correção que as escolas mandaram para o seu grupo. Conferir a lista de presença, corrigir ou responder.",
       "mascote": "tangara-consulta-certificados",
       "situacao": "pronta",
-      "endereco": "https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwkUtTzOueOtOcd8ygmNj5_ojuWpq5Ga5sMVRsgke48nu8tdvNj5ISU06x4ScUqJoKf/exec?tela=caixa"
+      "endereco": "https://formacaocontinuada-hue.github.io/area-do-formador/#/correcoes"
     },
     {
       "id": "calendario-escolar-formador",
