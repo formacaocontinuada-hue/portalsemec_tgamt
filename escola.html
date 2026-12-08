@@ -1,177 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Área da Escola | Portal SEMEC</title>
-  <meta name="description" content="Área de trabalho das unidades escolares da Rede Municipal de Ensino de Tangará da Serra.">
   <link rel="icon" href="assets/marca/emblema-portal-semec.webp" type="image/webp">
-  <script>location.replace('../area-da-escola/' + location.hash);</script>
+  <link rel="canonical" href="https://formacaocontinuada-hue.github.io/area-da-escola/">
+  <script>
+    // Mantém rotas da interface, sem transportar parâmetros do login antigo.
+    var rota = /^#\/[a-z0-9-]+(?:\/[a-z0-9-]+)*\/?$/i.test(location.hash) ? location.hash : '';
+    location.replace('../area-da-escola/' + rota);
+  </script>
   <meta http-equiv="refresh" content="0; url=../area-da-escola/">
-  <script src="js/manutencao.js"></script>
-  <link rel="stylesheet" href="css/portal.css">
 </head>
-<body data-area-trabalho="escola">
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-
-  <!-- Porta: aparece enquanto a conta não foi confirmada -->
-  <div class="auth-page" id="porta" data-estado="verificando">
-    <main class="auth-main">
-      <div class="auth-shell">
-        <section class="auth-intro">
-          <span class="auth-brand">
-            <img src="assets/marca/brasao-tangara.webp" alt="Brasão de Tangará da Serra">
-            <span>
-              <strong>Prefeitura Municipal de Tangará da Serra</strong>
-              <small>SEMEC — Secretaria Municipal de Educação</small>
-            </span>
-          </span>
-          <p class="auth-kicker">Portal SEMEC</p>
-          <h2>Ferramentas da escola em um só lugar.</h2>
-        </section>
-
-        <section class="auth-card" aria-labelledby="porta-titulo" aria-live="polite">
-          <img class="auth-mascot" id="porta-mascote" src="assets/mascote/tangara-carregando.webp" alt="">
-          <p class="auth-kicker">Área da Escola</p>
-          <h1 id="porta-titulo">Verificando o acesso</h1>
-          <p id="porta-texto">Aguarde um instante.</p>
-          <p class="alert is-error" id="porta-alerta" hidden></p>
-          <button class="auth-submit" type="button" id="porta-botao" hidden>Entrar com a conta institucional</button>
-          <p class="auth-help" id="porta-ajuda" hidden>Você será levado à página de login do Google e voltará para cá automaticamente.</p>
-          <div class="auth-links">
-            <a href="index.html">Página inicial</a>
-            <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/entrar-em-contato.html">Entrar em contato</a>
-            <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/politica-privacidade.html">Política de Privacidade</a>
-            <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/acessibilidade.html">Acessibilidade</a>
-          </div>
-        </section>
-      </div>
-    </main>
-    <footer class="auth-footer">
-      <p>Portal SEMEC — Secretaria Municipal de Educação de Tangará da Serra</p>
-    </footer>
-  </div>
-
-  <!-- Área de trabalho: aparece depois que o backend confirma a unidade -->
-  <div id="area" hidden>
-    <aside class="sidebar" id="menu-lateral" aria-label="Menu principal">
-      <div class="sidebar-brand">
-        <img src="assets/marca/emblema-portal-semec.webp" alt="">
-        <div>
-          <strong>Portal SEMEC</strong>
-          <span>Área da Escola</span>
-        </div>
-      </div>
-      <button class="sidebar-close" type="button" aria-label="Fechar menu" data-menu-close>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-      </button>
-      <nav class="nav">
-        <div class="nav-group">
-          <p>Principal</p>
-          <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Página inicial do Portal</a>
-          <a href="escola.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Início da Escola</a>
-          <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13 7 21l5-2.5 5 2.5-1.5-8"/></svg>Central de Certificados</a>
-          <a href="calendario.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário Escolar</a>
-          <a href="https://formacaocontinuada-hue.github.io/quadro-de-servidores/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 11h5M18.5 8.5v5"/></svg>Quadro de servidores</a>
-          <a href="https://forms.gle/VdyqbNfHvVTnbWnV8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.5 16.5c.6-1.6 1.9-2.5 3.5-2.5s2.9.9 3.5 2.5M14 10h5M14 13.5h4"/></svg>Formulário da carteira</a>
-        </div>
-        <div class="nav-group">
-          <p>Funções adicionais</p>
-          <a href="https://formacaocontinuada-hue.github.io/tangara-sorteia/?de=escola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M10 7v10"/></svg>Tangará Sorteia</a>
-          <a href="https://formacaocontinuada-hue.github.io/calculadora-etapa1/?de=escola"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>Calculadora da Etapa I</a>
-        </div>
-        <div class="nav-group">
-          <p>Assistência</p>
-          <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/entrar-em-contato.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Entrar em contato</a>
-          <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/politica-privacidade.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6z"/></svg>Política de Privacidade</a>
-          <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/acessibilidade.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="1.5"/><path d="M5 8h14M12 8v6M9 21l3-7 3 7"/></svg>Acessibilidade</a>
-        </div>
-        <div class="nav-group">
-          <p>Conta</p>
-          <button type="button" data-sair><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>Sair</button>
-        </div>
-      </nav>
-    </aside>
-    <button class="backdrop" type="button" aria-label="Fechar menu" data-menu-close hidden></button>
-
-    <header class="topbar">
-      <div class="topbar-left">
-        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-lateral">
-          <span></span><span></span><span></span>
-        </button>
-        <div>
-          <p>Portal SEMEC / Área da Escola</p>
-          <h1>Início da Escola</h1>
-        </div>
-      </div>
-      <div class="user-summary">
-        <img src="assets/marca/brasao-tangara.webp" alt="" data-unidade-brasao>
-        <div>
-          <strong data-unidade-nome>Identificando unidade...</strong>
-          <span>Conta institucional</span>
-        </div>
-      </div>
-    </header>
-
-    <main class="main" id="conteudo">
-      <div class="content">
-        <div class="notice" id="area-aviso" hidden>
-          <div>
-            <strong id="area-aviso-titulo"></strong>
-            <span id="area-aviso-texto"></span>
-          </div>
-        </div>
-
-        <section class="unit-card" aria-labelledby="unidade-nome">
-          <div class="unit-card-logo"><img src="assets/marca/brasao-tangara.webp" alt="" data-unidade-brasao></div>
-          <div>
-            <p class="kicker">Unidade identificada</p>
-            <h2 id="unidade-nome" data-unidade-nome>Identificando unidade...</h2>
-            <span class="unit-card-network">Rede Municipal de Ensino</span>
-            <dl class="unit-meta">
-              <div><dt>INEP</dt><dd data-perfil="inep">—</dd></div>
-              <div><dt>Telefone</dt><dd data-perfil="telefone">—</dd></div>
-              <div><dt>Endereço</dt><dd data-perfil="endereco">—</dd></div>
-              <div><dt>E-mail da unidade</dt><dd data-perfil="email">—</dd></div>
-            </dl>
-          </div>
-        </section>
-
-        <section class="panel" aria-labelledby="gestores-titulo" data-perfil-gestores hidden>
-          <div class="panel-heading">
-            <div>
-              <p class="kicker">Equipe gestora</p>
-              <h2 id="gestores-titulo">Quem responde pela unidade</h2>
-            </div>
-          </div>
-          <dl class="unit-meta" data-perfil-lista></dl>
-          <p class="panel-nota">Algum dado da unidade errado ou desatualizado? <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/entrar-em-contato.html">Fale com a Formação Continuada</a>.</p>
-        </section>
-
-        <section class="page-heading">
-          <p class="kicker">Ferramentas</p>
-          <h2>O que a escola pode fazer aqui</h2>
-          <p>Cada ferramenta abre no próprio sistema e confere a sua conta antes de mostrar os dados.</p>
-        </section>
-        <div class="tool-grid" data-area="escola"></div>
-
-        <section class="page-heading" data-secao-grupo hidden>
-          <p class="kicker">Funções adicionais</p>
-          <h2>Apoio aos eventos e ao dia a dia</h2>
-          <p>Ferramentas de apoio que não usam dados de servidores. Cada uma tem o botão Voltar, que traz de volta para cá.</p>
-        </section>
-        <div class="tool-grid" data-area="escola" data-grupo="adicional" hidden></div>
-
-        <footer class="site-footer">
-          <strong>Portal SEMEC</strong>
-          <span>Secretaria Municipal de Educação de Tangará da Serra</span>
-        </footer>
-      </div>
-    </main>
-  </div>
-
-  <script src="js/acesso.js" defer></script>
-  <script src="js/portal.js" defer></script>
-  <script src="js/area.js" defer></script>
+<body>
+  <main>
+    <h1>Área da Escola</h1>
+    <p>Este endereço foi atualizado. <a href="../area-da-escola/">Abra a nova Área da Escola</a>.</p>
+    <p><a href="./">Voltar ao Portal SEMEC</a></p>
+  </main>
 </body>
 </html>
