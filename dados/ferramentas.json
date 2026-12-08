@@ -96,7 +96,7 @@
       "descricao": "Gerar os certificados de um evento em 3 passos: lista de presença, dados do evento e conferência. Sai 1 certificado de prova antes de liberar todos.",
       "mascote": "tangara-gerar-evento",
       "situacao": "pronta",
-      "endereco": "https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwHRyY3rusynNpVf6PE1_JzXTca9-o8BG9WMfubRR_HABe8bqDoiIS0uqX7zT0Kg4LYbQ/exec?tela=evento"
+      "endereco": "https://formacaocontinuada-hue.github.io/area-do-formador/#/gerar"
     },
     {
       "id": "correcoes-grupo",

@@ -22,7 +22,7 @@
       outraArea: {
         texto: "Esta área é das equipes da SEMEC. A conta da sua escola usa a Área da Escola.",
         botao: "Ir para a Área da Escola",
-        endereco: "escola.html"
+        endereco: "../area-da-escola/"
       }
     }
   };
