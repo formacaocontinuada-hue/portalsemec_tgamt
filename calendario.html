@@ -144,9 +144,14 @@
     </main>
   </div>
 
-  <script src="js/acesso.js" defer></script>
   <script src="js/portal.js" defer></script>
-  <script src="js/area.js" defer></script>
+  <script>
+    /* O calendário é público: abre direto, sem a página de login do Google (07/12/2026). */
+    document.getElementById('porta').hidden = true;
+    document.getElementById('area').hidden = false;
+    document.querySelectorAll('[data-unidade-nome]').forEach(function (el) { el.textContent = 'Rede Municipal de Ensino'; });
+    document.querySelectorAll('[data-sair]').forEach(function (el) { el.hidden = true; });
+  </script>
   <script src="js/volta-area.js" defer></script>
 </body>
 </html>

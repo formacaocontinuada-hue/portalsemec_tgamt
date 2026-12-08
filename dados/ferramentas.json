@@ -13,11 +13,11 @@
         "escola",
         "semec"
       ],
-      "nome": "Central de Certificados",
-      "descricao": "Consultar, visualizar e baixar os certificados dos servidores e gerar o relatório anual.",
+      "nome": "Validar certificado",
+      "descricao": "Validar a autenticidade de um certificado pelo código ou pelo QR Code.",
       "mascote": "tangara-central-certificados",
       "situacao": "pronta",
-      "endereco": "https://formacaocontinuada-hue.github.io/central-certificados-semec/"
+      "endereco": "https://formacaocontinuada-hue.github.io/central-certificados-semec/validar-certificado.html"
     },
     {
       "id": "quadro-servidores",
@@ -53,6 +53,17 @@
       "mascote": "tangara-area-formador",
       "situacao": "pronta",
       "endereco": "../area-do-formador/"
+    },
+    {
+      "id": "area-administrador",
+      "areas": [
+        "semec"
+      ],
+      "nome": "Área do Administrador",
+      "descricao": "Caixa de entrada, pedidos de correção, fila de emissão e certificados de toda a rede.",
+      "mascote": "tangara-area-administrador",
+      "situacao": "pronta",
+      "endereco": "../area-do-administrador/"
     },
     {
       "id": "certificados-publico",
@@ -158,7 +169,7 @@
       ],
       "grupo": "adicional",
       "nome": "Calculadora da Etapa I",
-      "descricao": "O professor escolhe o grupo, digita as horas dos certificados e vê o percentual da Etapa I pela IN 005/2026.",
+      "descricao": "O professor escolhe o grupo, digita as horas dos certificados e vê o percentual da Etapa I pela IN 004/2026.",
       "mascote": "tangara-calculadora",
       "situacao": "pronta",
       "endereco": "https://formacaocontinuada-hue.github.io/calculadora-etapa1/",
