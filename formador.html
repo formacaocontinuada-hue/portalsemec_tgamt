@@ -1,122 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Área do Formador | Portal SEMEC</title>
-  <meta name="description" content="Área de trabalho das ilhas formativas da Rede Municipal de Ensino de Tangará da Serra.">
   <link rel="icon" href="assets/marca/emblema-portal-semec.webp" type="image/webp">
-  <script>location.replace('../area-do-formador/' + location.hash);</script>
+  <link rel="canonical" href="https://formacaocontinuada-hue.github.io/area-do-formador/">
+  <script>
+    // Mantém rotas da interface, sem transportar parâmetros do login antigo.
+    var rota = /^#\/[a-z0-9-]+(?:\/[a-z0-9-]+)*\/?$/i.test(location.hash) ? location.hash : '';
+    location.replace('../area-do-formador/' + rota);
+  </script>
   <meta http-equiv="refresh" content="0; url=../area-do-formador/">
-  <script src="js/manutencao.js"></script>
-  <link rel="stylesheet" href="css/portal.css">
 </head>
-<body data-area-trabalho="formador">
-  <!--
-    Início da Área do Formador (18/11/2026).
-    Abre sem login: cada ferramenta confere a conta da ilha formativa
-    (@edu.tangaradaserra.mt.gov.br) quando é aberta. Os cartões vêm de
-    dados/ferramentas.json (área "formador").
-  -->
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-
-  <aside class="sidebar" id="menu-lateral" aria-label="Menu principal">
-    <div class="sidebar-brand">
-      <img src="assets/marca/emblema-portal-semec.webp" alt="">
-      <div>
-        <strong>Portal SEMEC</strong>
-        <span>Área do Formador</span>
-      </div>
-    </div>
-    <button class="sidebar-close" type="button" aria-label="Fechar menu" data-menu-close>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-    </button>
-    <nav class="nav">
-      <div class="nav-group">
-        <p>Principal</p>
-        <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Página inicial do Portal</a>
-        <a href="formador.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Início do Formador</a>
-        <a href="https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwkUtTzOueOtOcd8ygmNj5_ojuWpq5Ga5sMVRsgke48nu8tdvNj5ISU06x4ScUqJoKf/exec"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13 7 21l5-2.5 5 2.5-1.5-8"/></svg>Certificados gerados</a>
-        <a href="https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwHRyY3rusynNpVf6PE1_JzXTca9-o8BG9WMfubRR_HABe8bqDoiIS0uqX7zT0Kg4LYbQ/exec?tela=evento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Gerar certificados</a>
-        <a href="https://script.google.com/a/macros/edu.tangaradaserra.mt.gov.br/s/AKfycbwkUtTzOueOtOcd8ygmNj5_ojuWpq5Ga5sMVRsgke48nu8tdvNj5ISU06x4ScUqJoKf/exec?tela=caixa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h4l2 3h4l2-3h4"/><path d="M5 5h14l1 8v6H4v-6z"/></svg>Correções do meu grupo</a>
-        <a href="https://drive.google.com/drive/folders/1-2-Jfh7H1Fpz0_MdMpu26g_z9bjVDEno" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário Escolar</a>
-        <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/validar-certificado.html?de=formador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>Validar certificado</a>
-      </div>
-      <div class="nav-group">
-        <p>Funções adicionais</p>
-        <a href="https://formacaocontinuada-hue.github.io/tangara-sorteia/?de=formador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M10 7v10"/></svg>Tangará Sorteia</a>
-        <a href="https://formacaocontinuada-hue.github.io/calculadora-etapa1/?de=formador"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>Calculadora da Etapa I</a>
-      </div>
-      <div class="nav-group">
-        <p>Assistência</p>
-        <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/entrar-em-contato.html?de=formador"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Entrar em contato</a>
-        <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/politica-privacidade.html?de=formador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6z"/></svg>Política de Privacidade</a>
-        <a href="https://formacaocontinuada-hue.github.io/central-certificados-semec/acessibilidade.html?de=formador"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="1.5"/><path d="M5 8h14M12 8v6M9 21l3-7 3 7"/></svg>Acessibilidade</a>
-      </div>
-      <div class="nav-group">
-        <p>Conta</p>
-        <a href="https://accounts.google.com/AccountChooser"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>Trocar de conta</a>
-      </div>
-    </nav>
-  </aside>
-  <button class="backdrop" type="button" aria-label="Fechar menu" data-menu-close hidden></button>
-
-  <header class="topbar">
-    <div class="topbar-left">
-      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-lateral">
-        <span></span><span></span><span></span>
-      </button>
-      <div>
-        <p>Portal SEMEC / Área do Formador</p>
-        <h1>Início do Formador</h1>
-      </div>
-    </div>
-    <div class="user-summary">
-      <img src="assets/marca/brasao-tangara.webp" alt="">
-      <div>
-        <strong>Ilhas formativas</strong>
-        <span>Conta institucional da ilha</span>
-      </div>
-    </div>
-  </header>
-
-  <main class="main" id="conteudo">
-    <div class="content">
-      <section class="unit-card" aria-labelledby="area-nome">
-        <div class="unit-card-logo"><img src="assets/marca/formacao-continuada.webp" alt="Formação Continuada"></div>
-        <div>
-          <p class="kicker">Área de trabalho</p>
-          <h2 id="area-nome">Área do Formador</h2>
-          <span class="unit-card-network">Formação Continuada — Rede Municipal de Ensino</span>
-          <dl class="unit-meta">
-            <div><dt>Quem usa</dt><dd>As ilhas formativas da SEMEC</dd></div>
-            <div><dt>Entrada</dt><dd>Conta institucional da ilha (@edu.tangaradaserra.mt.gov.br)</dd></div>
-          </dl>
-        </div>
-      </section>
-
-
-      <section class="page-heading">
-        <p class="kicker">Ferramentas</p>
-        <h2>O que a formadora pode fazer aqui</h2>
-        <p>Cada ferramenta confere a conta da ilha antes de mostrar os dados.</p>
-      </section>
-      <div class="tool-grid" data-area="formador"></div>
-
-      <section class="page-heading" data-secao-grupo hidden>
-        <p class="kicker">Funções adicionais</p>
-        <h2>Apoio aos eventos e ao dia a dia</h2>
-        <p>Ferramentas de apoio que não usam dados de servidores. Cada uma tem o botão Voltar, que traz de volta para cá.</p>
-      </section>
-      <div class="tool-grid" data-area="formador" data-grupo="adicional" hidden></div>
-
-      <footer class="site-footer">
-        <strong>Portal SEMEC</strong>
-        <span>Secretaria Municipal de Educação de Tangará da Serra</span>
-      </footer>
-    </div>
+<body>
+  <main>
+    <h1>Área do Formador</h1>
+    <p>Este endereço foi atualizado. <a href="../area-do-formador/">Abra a nova Área do Formador</a>.</p>
+    <p><a href="./">Voltar ao Portal SEMEC</a></p>
   </main>
-
-  <script src="js/portal.js" defer></script>
 </body>
 </html>
